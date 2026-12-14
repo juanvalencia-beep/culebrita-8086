@@ -1,0 +1,12 @@
+tools/
+docs/
+build.sh
+*.OBJ
+*.obj
+*.EXE
+*.exe
+*.LOG
+*.log
+*.MAP
+stdout.txt
+stderr.txt
